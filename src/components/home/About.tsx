@@ -103,8 +103,8 @@ export default function About() {
               <div className="flex items-center gap-3">
                 <Phone size={18} className="text-secondary shrink-0" />
                 <div>
-                  <a href="tel:09784781693" className="text-xs font-semibold text-primary hover:text-secondary transition-colors block">
-                    097847 81693
+                  <a href="tel:080790 69156" className="text-xs font-semibold text-primary hover:text-secondary transition-colors block">
+                   +91 80790 69156
                   </a>
                 </div>
               </div>
